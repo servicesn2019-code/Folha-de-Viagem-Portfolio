@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101913">
+  <meta name="description" content="Descubra as modalidades, clubes e locais de prática no concelho de Vila Verde.">
+  <title>Vila Verde — Os talentos da nossa terra</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="catalogo.js"></script>
+  <script defer src="app.js"></script>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+  <div class="masthead">
+  <header class="site-header">
+    <div class="wrap site-header-inner">
+      <a href="#" aria-label="Vila Verde com Voz — início">
+        <img src="logo-vila-verde-com-voz.webp" width="640" height="234" alt="Vila Verde com Voz">
+      </a>
+      <button class="restricted-button" type="button" aria-haspopup="dialog" id="abrir-acesso">Acesso restrito</button>
+    </div>
+  </header>
+  <dialog id="acesso-restrito" aria-labelledby="acesso-titulo">
+    <h2 id="acesso-titulo">Acesso restrito</h2>
+    <p>A área administrativa estará disponível numa versão futura.</p>
+    <form method="dialog"><button class="restricted-button" autofocus>Fechar</button></form>
+  </dialog>
+  <section class="hero" aria-labelledby="titulo-capa">
+    <div class="wrap hero-inner">
+      <h1 class="hero-title" id="titulo-capa">VILA VERDE</h1>
+      <p class="tagline">Os talentos da nossa terra</p>
+      <form class="search" role="search">
+        <label for="pesquisa">Qual o desporto que procura?</label>
+        <div class="search-input">
+          <span aria-hidden="true">⌕</span>
+          <input id="pesquisa" type="search" placeholder="Ex.: futebol, natação, Prado…" autocomplete="off">
+        </div>
+      </form>
+    </div>
+  </section>
+  </div>
+  <main class="wrap" id="conteudo">
+    <nav id="caminho" aria-label="Onde está"></nav>
+    <section id="vista" aria-labelledby="titulo"></section>
+    <p id="estado" class="sr-only" aria-live="polite"></p>
+  </main>
+  <footer class="wrap site-footer">
+    <p>© <time id="ano-copyright" datetime="2026">2026</time> Vila Verde com Voz</p>
+    <nav aria-label="Informações do portal">
+      <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=pt">Regulamento Geral sobre a Proteção de Dados (RGPD)</a>
+      <a href="https://claude.ai/artifact/J7DQu6pkvcbhkFnFkCshCe">Protótipo de referência</a>
+    </nav>
+  </footer>
+  <noscript>Ative o JavaScript para consultar o catálogo desportivo.</noscript>
+</body>
+</html>
