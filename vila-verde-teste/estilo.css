@@ -70,3 +70,7 @@ footer p { margin: 0 0 .25rem; }
 .site-footer p { margin: 0; }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: .45rem 1rem; }
 
+
+.icone-local { display: inline-block; flex: none; width: 1.05rem; height: 1.05rem; background: currentColor; }
+.icone-pesquisar { mask: url("./imagens/icones/pesquisar.svg") center / contain no-repeat; }
+.icone-avancar { mask: url("./imagens/icones/avancar.svg") center / contain no-repeat; }

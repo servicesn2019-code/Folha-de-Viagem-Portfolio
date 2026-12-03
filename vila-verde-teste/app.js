@@ -36,7 +36,7 @@ function grelha(items) {
   const grid = criar("div", "", "grid");
   for (const [label, href, detail] of items) {
     const item = link(label, href, "tile");
-    const badge = criar("span", String(detail), "counter");
+    const badge = detail === "›" ? criar("span", "", "icone-local icone-avancar") : criar("span", String(detail), "counter");
     if (detail === "›") badge.setAttribute("aria-hidden", "true");
     item.append(badge);
     grid.append(item);
@@ -56,7 +56,7 @@ function migalhas(modalidade, freguesia, emPesquisa = false) {
   if (freguesia) partes.push(criar("span", freguesia));
   partes.forEach((parte, i) => {
     if (i) {
-      const separador = criar("span", "›");
+      const separador = criar("span", "", "icone-local icone-avancar");
       separador.setAttribute("aria-hidden", "true");
       caminho.append(separador);
     }
