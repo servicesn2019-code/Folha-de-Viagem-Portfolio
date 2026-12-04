@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const prefix = "folha-de-viagem:" + scope + ":";
-const cacheName = prefix + "1";
+const cacheName = prefix + "2";
 const paths = ["./", "./index.html", "./es.html", "./en.html", "./manifest.webmanifest",
   "./icon-192.png", "./icon-512.png"];
 const urls = new Set(paths.map(path => new URL(path, scope).href));
