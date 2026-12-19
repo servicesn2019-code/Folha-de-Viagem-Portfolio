@@ -250,7 +250,7 @@ function renderSearch(){
   function show(){
     const items=selectedTrips();
     results.innerHTML='<p class="totals">'+items.length+' '+(items.length===1?'viaje':'viajes')+' · '+num(items.reduce((sum,item)=>sum+distance(item),0))+' km en total</p>'+
-      (items.length?items.map(item=>'<article class="section trip"><div><h3>'+safe(item.from)+' → '+safe(item.to)+'</h3><p>'+countryText(item.origin)+' · '+countryText(item.destination)+'</p><p>'+tripDateText(item.start)+' — '+tripDateText(item.end)+'</p><p>'+num(distance(item))+' km</p></div><button type="button" class="secondary small" data-edit="'+safe(item.id)+'">Editar</button></article>').join(""):'<p class="hint">No se han encontrado viajes.</p>');
+      (items.length?items.map(item=>'<article class="section trip"><div><p><strong>Salida</strong> · '+tripDateText(item.start)+' · '+safe(item.from)+' · '+countryText(item.origin)+'</p><p><strong>Llegada</strong> · '+tripDateText(item.end)+' · '+safe(item.to)+' · '+countryText(item.destination)+'</p><p>'+num(distance(item))+' km</p></div><button type="button" class="secondary small" data-edit="'+safe(item.id)+'">Editar</button></article>').join(""):'<p class="hint">No se han encontrado viajes.</p>');
   }
   view.querySelector("#filter-plate").onchange=event=>{filters.plate=event.target.value;saveState();show();};
   view.querySelector("#period").onchange=event=>{if(event.target.value){filters.period=event.target.value;saveState();show();}};
